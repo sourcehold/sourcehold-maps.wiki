@@ -55,7 +55,7 @@ A section can be in a compressed state. Most tile data sections are stored in a 
 | [1042](Section-1042) |||
 | [1043](Section-1043) | Tile data (byte)  ||
 | [1044](Section-1044) | Int               | Map orientation. |
-| [1045](Section-1045) | Tile data (byte)  ||
+| [1045](Section-1045) | Tile data (byte)  | Terrain height data, logical |
 | [1046](Section-1046) | Int               ||
 | [1047](Section-1047) | Int               ||
 | [1048](Section-1048) | Int               ||
