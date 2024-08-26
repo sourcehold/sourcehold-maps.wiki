@@ -10,31 +10,31 @@ Welcome to the sourcehold-maps wiki!
    - [x] Figure out [unit type IDs](https://github.com/J-T-de/CrusaderData/blob/master/data/crusader_data.CT)
  - [X] Manipulate unit location
  - [X] Manipulate unit path
- - [ ] Manipulate unit checkpoints
+ - [X] Manipulate unit checkpoints
  - [X] Manipulate unit health
- - [ ] Manipulate unit owner
- - [ ] Manipulate unit task
+ - [X] Manipulate unit owner
+ - [X] Manipulate unit task
  - [X] Manipulate unit destination
- - [ ] Manipulate unit grouping
- - [ ] Manipulate items carried by worker
+ - [X] Manipulate unit grouping
+ - [X] Manipulate items carried by worker
   
 ## Buildings
- - [x] Manipulate building type
-   - [ ] Figure out [building type IDs](https://github.com/J-T-de/CrusaderData/blob/master/data/crusader_data.CT)
+ - [X] Manipulate building type
+   - [X] Figure out [building type IDs](https://github.com/J-T-de/CrusaderData/blob/master/data/crusader_data.CT)
    - [ ] Correct building tile drawing
- - [ ] Manipulate worker associated with building
- - [ ] Manipulate building sleep state
- - [ ] Manipulate building health/damage
+ - [X] Manipulate worker associated with building
+ - [X] Manipulate building sleep state (isn't set per building)
+ - [X] Manipulate building health/damage
  - [ ] Manipulate building on fire
  
 ## Terrain
- - [ ] Manipulate terrain height
- - [ ] Manipulate terrain type
- - [ ] Manipulate terrain type pattern
+ - [X] Manipulate terrain height
+ - [X] Manipulate terrain type
+ - [X] Manipulate terrain type pattern
 
 ## General map info
- - [ ] Manipulate balanced/unbalanced
- - [ ] Manipulate advantage (deathmatch, ...)
+ - [X] Manipulate balanced/unbalanced
+ - [X] Manipulate advantage (deathmatch, ...)
  - [X] Manipulate locked state (unlock maps for editor)
  
 ## General game experience
@@ -56,6 +56,7 @@ The data sections are often compressed, and contain, for example:
 - tile data (terrain, terrain height, buildings)
 - unit data (unit locations, unit health)
 - current year
+- player data (resources in stock, etc.)
 
 However, it is currently unclear what some sections represent.
 
